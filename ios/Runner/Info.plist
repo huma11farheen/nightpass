@@ -60,6 +60,10 @@
 		</array>
 		<key>FirebaseAppDelegateProxyEnabled</key>
 		<false/>
+		<key>NSCameraUsageDescription</key>
+		<string>NightPass uses the camera so you can take a photo for your profile.</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>NightPass accesses your photo library so you can choose a photo for your profile.</string>
 		<key>NSLocationWhenInUseUsageDescription</key>
 		<string>Clubship uses your location to show nearby clubs on the map.</string>
 	</dict>
