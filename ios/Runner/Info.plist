@@ -5,7 +5,7 @@
 		<key>CFBundleDevelopmentRegion</key>
 		<string>$(DEVELOPMENT_LANGUAGE)</string>
 		<key>CFBundleDisplayName</key>
-		<string>Clubship</string>
+		<string>NightPass</string>
 		<key>CFBundleExecutable</key>
 		<string>$(EXECUTABLE_NAME)</string>
 		<key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
 		<key>CFBundleInfoDictionaryVersion</key>
 		<string>6.0</string>
 		<key>CFBundleName</key>
-		<string>clubship</string>
+		<string>NightPass</string>
 		<key>CFBundlePackageType</key>
 		<string>APPL</string>
 		<key>CFBundleShortVersionString</key>
@@ -65,6 +65,6 @@
 		<key>NSPhotoLibraryUsageDescription</key>
 		<string>NightPass accesses your photo library so you can choose a photo for your profile.</string>
 		<key>NSLocationWhenInUseUsageDescription</key>
-		<string>Clubship uses your location to show nearby clubs on the map.</string>
+		<string>NightPass uses your location to show nearby clubs on the map.</string>
 	</dict>
 </plist>
