@@ -126,6 +126,8 @@ class ButTicketViewModel extends StateNotifier<BuyTicketState> {
   }
 
   void decrementMaleTickets() {
+    if (state.maleTicketCount <= 0) return; // Prevent going below 0
+
     final newCount = state.maleTicketCount - 1;
     final updatedAttendees = state.maleAttendee.length > newCount
         ? state.maleAttendee.sublist(0, newCount)
